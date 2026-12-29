@@ -1,4 +1,4 @@
 "use client";
-import { createAuthClient } from "@neondatabase/auth/next";
+import { createAuthClient } from "@neon/auth/next";
 
 export const authClient = createAuthClient();

@@ -104,7 +104,7 @@ Backend coverage includes rules, accounts, review, and opponent privacy/adaptati
 
 GitHub Actions use disposable Postgres 17, pinned action commits, locked installs, API contract drift checks, Python lint/format/tests/migrations/simulation, frontend types/lint/unit/build, and Chromium flows. Failure artifacts include traces, screenshots, and server logs. A second workflow audits production dependencies weekly and on dependency changes; Dependabot groups npm, uv, and Actions updates. No auto-merge or deploy credentials are granted to workflows.
 
-The JavaScript runtime audit has no high/critical findings; one low-severity transitive `deepmerge` advisory remains in the SDK’s unused email-template UI dependency with no patched version. Python runtime audit reports no known vulnerabilities. Auth dependency overrides keep Better Auth and Zod on patched versions and are checked by the lockfile/audit workflow.
+The JavaScript runtime audit fails on high or critical advisories. The Python runtime audit checks the locked production requirements and fails on any known vulnerability.
 
 ### Visual verification
 
